@@ -1,5 +1,3 @@
-# Core Feature Implementation  
-
 ## **Focus: Exam Content Generation with LLM Integration and RAG**  
 
 ## **Immediate Next Steps: Core Feature Development**  
