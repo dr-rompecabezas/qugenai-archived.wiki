@@ -1,1 +1,1 @@
-Welcome to the qugenai wiki!
+Welcome to the QuGenAI wiki!
